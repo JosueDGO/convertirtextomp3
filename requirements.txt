@@ -1,0 +1,5 @@
+edge-tts
+customtkinter
+tkinterdnd2
+python-docx
+pypdf
